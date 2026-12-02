@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Night Skincare Routine</title>
+
+    <style>
+        /* ---------- Common Styling ---------- */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 25px;
+            background-color: #f4f0f8;
+            color: #292238;
+        }
+
+        h1 {
+            text-align: center;
+            color: #542c70;
+        }
+
+        h2 {
+            color: #68418a;
+        }
+
+        .box {
+            background-color: white;
+            border: 1px solid #c9b3dd;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        code {
+            background-color: #f0e6f7;
+            padding: 3px 6px;
+            border-radius: 4px;
+            color: #8b3c9e;
+        }
+
+        /* ---------- 1. ::before ---------- */
+        .tip::before {
+            content: "Night Tip: ";
+            color: green;
+            font-weight: bold;
+        }
+
+        /* ---------- 2. ::after ---------- */
+        .abc::after {
+            content: " *";
+            color: red;
+            font-weight: bold;
+        }
+
+        /* ---------- 3. ::first-letter ---------- */
+        .drop-cap::first-letter {
+            font-size: 48px;
+            font-weight: bold;
+            color: purple;
+            float: left;
+            line-height: 1;
+            margin-right: 8px;
+        }
+
+        /* ---------- 4. ::first-line ---------- */
+        .intro::first-line {
+            font-weight: bold;
+            color: #8b3c9e;
+        }
+
+        /* ---------- 5. ::selection ---------- */
+        .highlight::selection {
+            background-color: #e8b9f5;
+            color: #542c70;
+        }
+
+        /* ---------- 6. ::marker ---------- */
+        .steps li::marker {
+            color: #9b59b6;
+            font-size: 22px;
+        }
+
+        /* ---------- Input Styling ---------- */
+        input {
+            padding: 12px;
+            width: 100%;
+            border: 1px solid #b99bcf;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        /* ---------- 7. ::placeholder ---------- */
+        input::placeholder {
+            color: purple;
+            font-style: italic;
+        }
+
+        /* ---------- Bonus: ::after ---------- */
+        .underline::after {
+            content: "";
+            display: block;
+            width: 75px;
+            height: 5px;
+            background-color: #d69be8;
+            margin-top: 5px;
+            border-radius: 5px;
+        }
+
+        /* ---------- Responsive Design ---------- */
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            .box {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🌙 My Night Skincare Routine</h1>
+
+    <div class="box">
+        <p>
+            A good <strong>night skincare routine</strong>
+            helps remove dirt, excess oil and makeup while keeping
+            your skin clean and moisturized.
+        </p>
+
+        <p>
+            CSS Syntax:
+            <code>selector::pseudo-element { property: value; }</code>
+        </p>
+    </div>
+
+    <!-- 1. BEFORE -->
+    <div class="box">
+        <h2>1. Cleanse Your Face</h2>
+
+        <p class="tip">
+            Wash your face with a gentle cleanser to remove
+            dirt, oil and makeup.
+        </p>
+
+        <p>
+            A clean face is the first step of a night skincare routine.
+        </p>
+    </div>
+
+    <!-- 2. AFTER -->
+    <div class="box">
+        <h2>2. Apply Moisturizer</h2>
+
+        <p class="abc">Moisturizer</p>
+
+        <p>
+            Apply a suitable moisturizer to keep your skin hydrated
+            throughout the night.
+        </p>
+    </div>
+
+    <!-- 3. FIRST LETTER -->
+    <div class="box">
+        <h2>3. Skin Care Reminder</h2>
+
+        <p class="drop-cap">
+            Taking care of your skin every night is important.
+            Follow a simple routine consistently and choose products
+            suitable for your skin type.
+        </p>
+    </div>
+
+    <!-- 4. FIRST LINE -->
+    <div class="box">
+        <h2>4. Why Night Skincare Matters</h2>
+
+        <p class="intro">
+            Nighttime is a great opportunity to care for your skin.
+            Cleanse gently, moisturize and get enough sleep.
+            Consistency is more important than using too many products.
+        </p>
+    </div>
+
+    <!-- 5. SELECTION -->
+    <div class="box">
+        <h2>5. Daily Skincare Reminder</h2>
+
+        <p class="highlight">
+            Never sleep with makeup on. Clean your face before going
+            to bed and keep your skincare routine simple.
+        </p>
+
+        <p>
+            Select the text above to see the special highlight effect.
+        </p>
+    </div>
+
+    <!-- 6. MARKER -->
+    <div class="box">
+        <h2>6. Night Skincare Steps</h2>
+
+        <ul class="steps">
+            <li>Remove makeup and sunscreen.</li>
+            <li>Wash your face with a gentle cleanser.</li>
+            <li>Apply serum if suitable for your skin.</li>
+            <li>Apply moisturizer.</li>
+            <li>Apply lip balm.</li>
+            <li>Get 7–9 hours of sleep.</li>
+        </ul>
+    </div>
+
+    <!-- 7. PLACEHOLDER -->
+    <div class="box">
+        <h2>7. Your Skincare Journal</h2>
+
+        <p>Write your name below:</p>
+
+        <input
+            type="text"
+            placeholder="Enter your name here"
+            aria-label="Your name"
+        >
+    </div>
+
+    <!-- BONUS -->
+    <div class="box">
+        <h2 class="underline">Bonus: Self Care Reminder</h2>
+
+        <p>
+            Remember to drink enough water, maintain a balanced diet
+            and follow your skincare routine regularly.
+        </p>
+    </div>
+
+    <!-- KEY POINTS -->
+    <div class="box">
+        <h2>Key Points to Remember</h2>
+
+        <ul>
+            <li><code>::before</code> adds content before an element.</li>
+            <li><code>::after</code> adds content after an element.</li>
+            <li><code>::first-letter</code> styles the first letter.</li>
+            <li><code>::first-line</code> styles the first line.</li>
+            <li><code>::selection</code> styles selected text.</li>
+            <li><code>::marker</code> styles list bullets.</li>
+            <li><code>::placeholder</code> styles input hint text.</li>
+        </ul>
+    </div>
+
+</body>
+</html>
